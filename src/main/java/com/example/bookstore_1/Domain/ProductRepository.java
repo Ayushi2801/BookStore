@@ -2,6 +2,7 @@ package com.example.bookstore_1.Domain;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-interface ProductRepository extends JpaRepository<ProductEntity,Long>
+//repository for ProductEntity whose primary key type is Long
+interface ProductRepository extends JpaRepository<ProductEntity,int>
 {
 }
